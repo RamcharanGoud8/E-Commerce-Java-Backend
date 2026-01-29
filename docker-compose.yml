@@ -10,13 +10,13 @@ services:
     ports:
       - "3307:3306"
     environment:
-      MYSQL_ROOT_PASSWORD: Kr12@984872
+      MYSQL_ROOT_PASSWORD: Ramcharan8@
     volumes:
       - mysql_data:/var/lib/mysql
     networks:
       - ecommerce-network
     healthcheck:
-      test: ["CMD", "mysqladmin" ,"ping", "-h", "localhost", "-u", "root", "-pKr12@984872"]
+      test: ["CMD", "mysqladmin" ,"ping", "-h", "localhost", "-u", "root", "-pRamcharan8@"]
       interval: 10s
       timeout: 5s
       retries: 10

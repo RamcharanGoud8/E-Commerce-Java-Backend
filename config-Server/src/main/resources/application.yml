@@ -8,6 +8,6 @@ spring:
     config:
       server:
         git:
-          uri: https://github.com/vamsikrishna-ch07/config-repo
+          uri: https://github.com/RamcharanGoud8/ecommerce-config-repo
           clone-on-start: true
           default-label: main
